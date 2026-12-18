@@ -25,10 +25,8 @@ jobs:
           gradle-version: '8.7'
 
       - name: Extract Android project
-        run: |
-          ZIP_FILE=$(find . -maxdepth 1 -iname '*.zip' -print -quit)
-          test -n "$ZIP_FILE"
-          unzip -q "$ZIP_FILE" -d .
+  run: |
+    unzip -q ZONE_PDA_Update_Source.zip -d .
 
       - name: Build APK
         run: |
